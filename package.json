@@ -1,0 +1,24 @@
+{
+  "name": "assignment4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start:dev": "node --watch main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yousef1Hamdy/Yousef-Hamdy---C45-Mon-Thur-3PM-Node.js-with-offline---Assignment-3-and-01099656887-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Yousef1Hamdy/Yousef-Hamdy---C45-Mon-Thur-3PM-Node.js-with-offline---Assignment-3-and-01099656887-/issues"
+  },
+  "homepage": "https://github.com/Yousef1Hamdy/Yousef-Hamdy---C45-Mon-Thur-3PM-Node.js-with-offline---Assignment-3-and-01099656887-#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
